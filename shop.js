@@ -56,7 +56,7 @@ const views={
 home(){
   app.innerHTML=`<div class="wrap"><section class="hero"><div><h1>Better coffee starts at home.</h1>
   <p>Kettles, grinders and drippers picked for daily brewing. Free shipping on orders over S$80.</p>
-  <a class="btn" href="shop.html">Shop all gear</a><a class="btn alt" href="shop.html?cat=Brewing">Browse brewing</a></div>
+  <a class="shop-all-btn" href="shop.html">Shop all gear</a><a class="btn alt" href="shop.html?cat=Brewing">Browse brewing</a></div>
   <div class="tiles">${P.slice(0,4).map(tile).join('')}</div></section>
   <h2>Bestsellers</h2><div class="grid" id="list">${P.slice(0,4).map(card).join('')}</div>
   <div class="strip"><div><strong>Free shipping over S$80</strong>Delivered in 2 to 4 working days.</div><div><strong>30-day returns</strong>Unused gear goes back, no questions.</div><div><strong>Two-year warranty</strong>On every kettle and grinder.</div></div></div>`;
